@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agencia de Viajes - Explora Culturas</title>
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+    <!-- Capa de partículas -->
+    <div class="particles" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Luz que sigue el cursor -->
+    <div class="cursor-glow"></div>
+
+<body>
+
+    <!-- =========================
+         ENCABEZADO Y NAVEGACIÓN
+    ========================== -->
+    <header class="header">
+        <nav class="navbar" role="navigation" aria-label="Menú principal">
+            <a href="#inicio" class="logo">
+                <span class="logo-icon" aria-hidden="true">✈</span>
+                <span>Explora <b>Culturas</b></span>
+            </a>
+
+            <ul class="menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#destinos">Destinos</a></li>
+                <li><a href="#paquetes">Paquetes</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#reseñas">Reseñas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><button id="btn-tema" class="btn-tema" aria-label="Cambiar tema">🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenido-principal">
+
+        <!-- =========================
+             HERO / INICIO
+        ========================== -->
+        <section id="inicio" class="hero" aria-labelledby="titulo-principal">
+            <div class="hero-background" aria-hidden="true"></div>
+
+            <div class="hero-content">
+                <p class="hero-small">
+                    ✦ DESCUBRE · EXPLORA · VIVE
+                </p>
+
+                <h1 id="titulo-principal">
+                    Tu próxima
+                    <span>aventura</span>
+                    comienza aquí.
+                </h1>
+
+                <p class="hero-description">
+                    Descubre destinos extraordinarios, conoce nuevas culturas y convierte cada viaje en una historia que recordarás para siempre.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#destinos" class="btn btn-primary">
+                        Explorar destinos →
+                    </a>
+                    <a href="#paquetes" class="btn btn-secondary">
+                        Ver paquetes
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+             ESTADÍSTICAS
+        ========================== -->
+        <section class="stats" aria-label="Estadísticas de la agencia">
+            <div class="stat">
+                <strong>+1.200</strong>
+                <span>Viajeros felices</span>
+            </div>
+
+            <div class="stat">
+                <strong>35+</strong>
+                <span>Destinos</span>
+            </div>
+
+            <div class="stat">
+                <strong>4.9</strong>
+                <span>Calificación</span>
+            </div>
+
+            <div class="stat">
+                <strong>10</strong>
+                <span>Años de experiencia</span>
+            </div>
+        </section>
+
+        <!-- =========================
+             DESTINOS
+        ========================== -->
+        <section id="destinos" class="destinos section" class="reveal">
+            <div class="section-title">
+                <p>DESTINOS Y EXPERIENCIAS</p>
+                <h2>
+                    El mundo está
+                    <span>esperando por ti.</span>
+                </h2>
+                <span>
+                    Elige el tipo de aventura que buscas y encuentra el lugar perfecto.
+                </span>
+            </div>
+
+            <div class="destinos-grid">
+                <!-- Cartagena -->
+                <article class="destino destino-grande glow-card">
+                    <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=1200&q=80" alt="Vista panorámica de la playa tropical de Cartagena de Indias">
+                    
+                    <div class="destino-overlay">
+                        <div>
+                            <small>COLOMBIA</small>
+                            <h3>Cartagena</h3>
+                            <p>Sol, mar y una ciudad llena de historia.</p>
+                        </div>
+                        <a href="#contacto" aria-label="Ver detalles de viaje a Cartagena">
+                            ↗
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Eje Cafetero -->
+                <article class="destino glow-card">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80" alt="Montañas verdes y naturaleza del Eje Cafetero">
+                    
+                    <div class="destino-overlay">
+                        <div>
+                            <small>COLOMBIA</small>
+                            <h3>Eje Cafetero</h3>
+                        </div>
+                        <a href="#contacto" aria-label="Ver detalles de viaje al Eje Cafetero">
+                            ↗
+                        </a>
+                    </div>
+                </article>
+
+                <!-- París -->
+                <article class="destino glow-card">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=80" alt="Arquitectura emblemática de la ciudad de París">
+                    
+                    <div class="destino-overlay">
+                        <div>
+                            <small>FRANCIA</small>
+                            <h3>París</h3>
+                        </div>
+                        <a href="#contacto" aria-label="Ver detalles de viaje a París">
+                            ↗
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- =========================
+             PAQUETES
+        ========================== -->
+        <section id="paquetes" class="paquetes section">
+            <div class="section-title">
+                <p>NUESTROS PAQUETES</p>
+                <h2>
+                    Viajes diseñados
+                    <span>para ti.</span>
+                </h2>
+            </div>
+
+            <div class="paquetes-grid">
+                <!-- Paquete 1 -->
+                <article class="paquete glow-card">
+                    <div class="paquete-image">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80" alt="Playa paradisíaca del Caribe con arena blanca">
+                        <span>MÁS VENDIDO</span>
+                    </div>
+
+                    <div class="paquete-content">
+                        <small>🏝️ CARIBE</small>
+                        <h3>Aventura Caribe</h3>
+                        <p>Disfruta de las playas y la magia de Cartagena.</p>
+
+                        <div class="paquete-info">
+                            <span>📅 5 días / 4 noches</span>
+                            <strong>$1.250.000</strong>
+                        </div>
+
+                        <a href="#contacto" class="paquete-btn">
+                            Reservar viaje a Aventura Caribe →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Paquete 2 -->
+                <article class="paquete glow-card">
+                    <div class="paquete-image">
+                        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80" alt="Paisaje natural de montaña en Colombia">
+                    </div>
+
+                    <div class="paquete-content">
+                        <small>🌿 NATURALEZA</small>
+                        <h3>Ruta de los Andes</h3>
+                        <p>Una experiencia rodeada de naturaleza, montañas y aventura.</p>
+
+                        <div class="paquete-info">
+                            <span>📅 4 días / 3 noches</span>
+                            <strong>$980.000</strong>
+                        </div>
+
+                        <a href="#contacto" class="paquete-btn">
+                            Reservar viaje a Ruta de los Andes →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Paquete 3 -->
+                <article class="paquete glow-card">
+                    <div class="paquete-image">
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=80" alt="Vista icónica de París, Francia">
+                    </div>
+
+                    <div class="paquete-content">
+                        <small>🌎 INTERNACIONAL</small>
+                        <h3>Europa Inolvidable</h3>
+                        <p>Descubre París y vive una experiencia inolvidable en Europa.</p>
+
+                        <div class="paquete-info">
+                            <span>📅 8 días / 7 noches</span>
+                            <strong>$5.800.000</strong>
+                        </div>
+
+                        <a href="#contacto" class="paquete-btn">
+                            Reservar viaje a Europa Inolvidable →
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- =========================
+             INSPIRACIÓN / CARRUSEL 3D
+        ========================== -->
+        <section class="inspiracion">
+            <div class="inspiracion-text">
+                <p>INSPÍRATE</p>
+                <h2>
+                    El viaje comienza
+                    <span>con un sueño.</span>
+                </h2>
+                <p>
+                    Hay lugares que simplemente no se pueden explicar. Hay que vivirlos.
+                </p>
+            </div>
+
+            <div class="carrusel-3d-container">
+                <div class="carrusel-3d">
+                    <div class="tarjeta-3d glow-card" style="--i: 0;">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Paraíso tropical">
+                        <div class="info-3d">
+                            <span>01</span>
+                            <h3>Paraísos tropicales</h3>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta-3d glow-card" style="--i: 1;">
+                        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80" alt="Naturaleza">
+                        <div class="info-3d">
+                            <span>02</span>
+                            <h3>Conecta con la naturaleza</h3>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta-3d glow-card" style="--i: 2;">
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80" alt="Cultura">
+                        <div class="info-3d">
+                            <span>03</span>
+                            <h3>Descubre nuevas culturas</h3>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta-3d glow-card" style="--i: 3;">
+                        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=80" alt="Exploración">
+                        <div class="info-3d">
+                            <span>04</span>
+                            <h3>Espejos de Agua</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+             GALERÍA
+        ========================== -->
+        <section id="galeria" class="galeria section">
+            <div class="section-title">
+                <p>GALERÍA DE AVENTURAS</p>
+                <h2>
+                    Momentos que
+                    <span>inspiran el viaje.</span>
+                </h2>
+                <span>
+                    Explora algunas de las mejores postales capturadas por nuestros viajeros por el mundo.
+                </span>
+            </div>
+
+            <div class="galeria-grid">
+                <div class="galeria-item item-1 glow-card">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80" alt="Atardecer dorado en la playa del Caribe">
+                    <div class="galeria-overlay">
+                        <span class="tag">Caribe</span>
+                        <h3>Atardecer en Cartagena</h3>
+                    </div>
+                </div>
+
+                <div class="galeria-item item-2 glow-card">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="Cordillera y montañas de los Andes">
+                    <div class="galeria-overlay">
+                        <span class="tag">Aventura</span>
+                        <h3>Ruta Andina</h3>
+                    </div>
+                </div>
+
+                <div class="galeria-item item-3 glow-card">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80" alt="Calles y atractivos turísticos de París, Francia">
+                    <div class="galeria-overlay">
+                        <span class="tag">Cultura</span>
+                        <h3>Magia en París</h3>
+                    </div>
+                </div>
+
+                <div class="galeria-item item-4 glow-card">
+                    <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80" alt="Naturaleza pura y vegetación de bosques">
+                    <div class="galeria-overlay">
+                        <span class="tag">Naturaleza</span>
+                        <h3>Bosques Milenarios</h3>
+                    </div>
+                </div>
+
+                <div class="galeria-item item-5 glow-card">
+                    <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=900&q=80" alt="Espejo de agua en un lago cristalino">
+                    <div class="galeria-overlay">
+                        <span class="tag">Exploración</span>
+                        <h3>Espejos de Agua</h3>
+                    </div>
+                </div>
+
+                <div class="galeria-item item-6 glow-card">
+                    <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=900&q=80" alt="Sendero rodeado de árboles en un bosque">
+                    <div class="galeria-overlay">
+                        <span class="tag">Naturaleza</span>
+                        <h3>Senderos Místicos</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+             RESEÑAS
+        ========================== -->
+        <section id="reseñas" class="reseñas section" aria-labelledby="titulo-resenas">
+            <div class="section-title">
+                <p>RESEÑAS DE VIAJEROS</p>
+                <h2 id="titulo-resenas">
+                    No lo decimos
+                    <span>nosotros.</span>
+                </h2>
+                <span>
+                    Lo dicen las personas que ya vivieron la experiencia de viaje.
+                </span>
+            </div>
+
+            <div class="reseñas-grid">
+                <!-- Reseña 1 -->
+                <div class="reseña-card glow-card">
+                    <div class="estrellas" aria-label="Calificación de 5 estrellas">
+                        ★★★★★
+                    </div>
+                    <p class="reseña-texto">
+                        “Fue mucho más que un viaje. Descubrimos lugares increíbles, conocimos nuevas personas y vivimos momentos que nunca vamos a olvidar.”
+                    </p>
+                    <div class="reseña-autor">
+                        <div class="avatar-iniciales" aria-hidden="true">
+                            LM
+                        </div>
+                        <div class="autor-info">
+                            <h4>Laura Martínez</h4>
+                            <span>Viajera desde Colombia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reseña 2 -->
+                <div class="reseña-card glow-card">
+                    <div class="estrellas" aria-label="Calificación de 5 estrellas">
+                        ★★★★★
+                    </div>
+                    <p class="reseña-texto">
+                        “Excelente organización y atención. Una experiencia que definitivamente repetiría sin pensarlo dos veces.”
+                    </p>
+                    <div class="reseña-autor">
+                        <div class="avatar-iniciales avatar-naranja" aria-hidden="true">
+                            DR
+                        </div>
+                        <div class="autor-info">
+                            <h4>Daniel R.</h4>
+                            <span>Aventurero frecuente</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reseña 3 -->
+                <div class="reseña-card glow-card">
+                    <div class="estrellas" aria-label="Calificación de 5 estrellas">
+                        ★★★★★
+                    </div>
+                    <p class="reseña-texto">
+                        “Todo estuvo increíble de principio a fin. Los paisajes superaron por completo mis expectativas y la guía fue genial.”
+                    </p>
+                    <div class="reseña-autor">
+                        <div class="avatar-iniciales avatar-morado" aria-hidden="true">
+                            AM
+                        </div>
+                        <div class="autor-info">
+                            <h4>Andrés M.</h4>
+                            <span>Explorador cultural</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+             CONTACTO
+        ========================== -->
+        <section id="contacto" class="contacto" aria-labelledby="titulo-contacto">
+            <div class="contacto-contenido">
+                <div class="contacto-texto">
+                    <p>COMIENZA TU AVENTURA</p>
+                    <h2 id="titulo-contacto">
+                        ¿A dónde
+                        <span>nos vamos?</span>
+                    </h2>
+                    <p>
+                        Cuéntanos qué destino tienes en mente y nosotros te ayudaremos a convertirlo en una experiencia inolvidable.
+                    </p>
+
+                    <div class="contacto-datos">
+                        <span>📍 Bucaramanga, Santander</span>
+                        <span>📞 +57 316 05 12 872</span>
+                        <span>✉ contacto@aventuraglobal.com</span>
+                    </div>
+                </div>
+
+                <form class="formulario glow-card">
+                    <div class="campo">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required autocomplete="name">
+                    </div>
+
+                    <div class="campo">
+                        <label for="correo">Correo electrónico</label>
+                        <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" required autocomplete="email">
+                    </div>
+
+                    <div class="campo">
+                        <label for="destino">¿Qué destino te interesa?</label>
+                        <select id="destino" name="destino">
+                            <option value="">Selecciona un destino</option>
+                            <option value="Cartagena">Cartagena</option>
+                            <option value="Eje Cafetero">Eje Cafetero</option>
+                            <option value="París">París</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensaje">Cuéntanos tu idea</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Quiero viajar a..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Comenzar mi aventura →
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div>
+                <a href="#inicio" class="logo footer-logo">
+                    ✈ Aventura <b>Global</b>
+                </a>
+                <p>
+                    Viajes que se convierten en historias.
+                </p>
+            </div>
+
+            <div role="navigation" aria-label="Enlaces rápidos de pie de página">
+                <h3>Explora</h3>
+                <a href="#destinos">Destinos</a>
+                <a href="#paquetes">Paquetes</a>
+                <a href="#galeria">Galería</a>
+            </div>
+
+            <div>
+                <h3>Contacto</h3>
+                <p>Bucaramanga, Colombia</p>
+                <p>contacto@aventuraglobal.com</p>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>
+                © 2026 Aventura Global · Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de accesibilidad para lectura de voz -->
+<div class="accesibilidad-flotante" style="position: fixed; bottom: 20px; left: 20px; z-index: 9999;">
+    <button onclick="leerPaginaCompleta()" class="btn-hablar" style="background: #2563eb; color: white; border: none; padding: 12px 18px; border-radius: 50px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.3); display: flex; align-items: cent er; gap: 8px;">
+        🔊 Escuchar Página
+    </button>
+</div>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio personal de Laura Jimena Quiroz Preciado. Proyectos de desarrollo web y aprendizaje en ADSO.">
+  <title>Laura Quiroz | Portafolio</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <canvas id="butterflies" aria-hidden="true"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a href="#inicio" class="brand" aria-label="Inicio">L<span>Q</span></a>
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <ul class="nav__links">
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#skills">Habilidades</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#intereses">Intereses</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="inicio">
+    <div class="hero__content reveal">
+      <p class="hello">Hola, soy Laura 👋</p>
+      <h1>Aprendo, creo y voy <span>construyendo</span> mi camino en desarrollo web.</h1>
+      <p class="hero__text">Soy aprendiz de ADSO y me gusta convertir ideas sencillas en páginas que se sientan bonitas, claras y fáciles de usar.</p>
+      <div class="hero__buttons">
+        <a href="#proyectos" class="btn btn--primary">Ver mis proyectos</a>
+        <a href="#sobre-mi" class="btn btn--light">Conocerme un poco</a>
+      </div>
+    </div>
+    <div class="hero__shape shape-one"></div>
+    <div class="hero__shape shape-two"></div>
+  </header>
+
+  <main>
+    <section class="section about-section" id="sobre-mi">
+      <div class="section-heading reveal">
+        <span class="number">01</span>
+        <div><p class="kicker">Sobre mí</p><h2>Aprendiz de ADSO y desarrolladora web.</h2></div>
+      </div>
+      <div class="about">
+        <figure class="about__photo reveal">
+          <img src="img/ft.jpeg" alt="Laura Jimena Quiroz Preciado">
+        </figure>
+        <div class="about__text reveal">
+          <p>¡Hola! Soy <strong>Laura Jimena Quiroz Preciado</strong>, aprendiz del programa de Análisis y Desarrollo de Software (<strong>ADSO</strong>) en el SENA. Me apasiona el desarrollo web y la creación de soluciones digitales eficientes, combinando la lógica de programación con interfaces atractivas y funcionales.</p>
+          <p>A lo largo de mi formación y proyectos prácticos, he fortalecido mis habilidades técnicas en tecnologías como <strong>HTML5, CSS3, JavaScript, PHP y bases de datos MySQL</strong>, además de gestionar el control de versiones con <strong>Git y GitHub</strong>. Me motiva especialmente transformar ideas en experiencias interactivas y accesibles, como lo reflejan proyectos recientes como <em>LAUPRÉA BEAUTY</em> o <em>Lumen</em>.</p>
+          <p>Además del código, disfruto explorando áreas creativas y dinámicas que complementan mi perfil profesional: el dibujo, la lectura, los deportes como el voleibol y el fútbol, y la constante curiosidad por aprender nuevas herramientas tecnológicas.</p>
+          
+          <div class="mini-stats">
+            <div><strong>ADSO</strong><span>SENA Bucaramanga</span></div>
+            <div><strong>Web</strong><span>Frontend & PHP</span></div>
+            <div><strong>GitHub</strong><span>Versión y código</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-heading reveal">
+        <span class="number">02</span>
+        <div><p class="kicker">Lo que estoy usando</p><h2>Mis habilidades</h2></div>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><div class="skill-top"><span>HTML5</span><b>75%</b></div><div class="bar"><i style="--pct:75%"></i></div><p>Estructura y semántica para páginas web.</p></article>
+        <article class="skill-card reveal"><div class="skill-top"><span>CSS3</span><b>60%</b></div><div class="bar"><i style="--pct:60%"></i></div><p>Diseño, responsive, animaciones y estilos.</p></article>
+        <article class="skill-card reveal"><div class="skill-top"><span>JavaScript</span><b>20%</b></div><div class="bar"><i style="--pct:20%"></i></div><p>Estoy empezando a darle más interacción a mis páginas.</p></article>
+        <article class="skill-card reveal"><div class="skill-top"><span>Git / GitHub</span><b>En práctica</b></div><div class="bar"><i style="--pct:45%"></i></div><p>Versionado y organización de mis proyectos.</p></article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="proyectos">
+      <div class="section-heading reveal">
+        <span class="number">03</span>
+        <div><p class="kicker">Cosas que he hecho</p><h2>Mis proyectos</h2></div>
+      </div>
+      <p class="section-intro reveal">Estos son algunos de los proyectos que más me han gustado hacer. En cada uno he podido probar ideas diferentes y aprender algo nuevo.</p>
+
+      <div class="project-showcase reveal" data-carousel>
+        <button class="carousel-btn carousel-btn--prev" type="button" aria-label="Proyecto anterior">‹</button>
+        <div class="carousel-viewport">
+          <div class="projects-track">
+            <article class="project-card is-active">
+              <div class="project-image"><img src="img/travel-cover.svg" alt="Vista previa del proyecto Explora Culturas"></div>
+              <div class="project-content">
+                <span class="project-type">Sitio web</span>
+                <h3>Explora Culturas</h3>
+                <p>Una agencia de viajes ficticia con destinos, paquetes, galería, reseñas y formulario de contacto. Practiqué navegación, diseño responsive y pequeños detalles de interacción.</p>
+                <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                <a class="project-link" href="projects/travel/index.html">Ver proyecto <span>↗</span></a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-image"><img src="projects/tears/img/portada.jfif" alt="Portada del proyecto El fabricante de lágrimas"></div>
+              <div class="project-content">
+                <span class="project-type">Sitio temático</span>
+                <h3>El fabricante de lágrimas</h3>
+                <p>Una página inspirada en la novela, con una estética oscura, secciones informativas, galería, trivia y elementos interactivos.</p>
+                <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                <a class="project-link" href="projects/tears/index.html">Ver proyecto <span>↗</span></a>
+              </div>
+            </article>
+
+            <article class="project-card project-card--portfolio">
+              <div class="project-preview portfolio-preview"><span>♡</span><small>MI ESPACIO</small><strong>Laura Quiroz</strong></div>
+              <div class="project-content">
+                <span class="project-type">Proyecto personal</span>
+                <h3>Este portafolio</h3>
+                <p>Mi espacio para reunir lo que voy aprendiendo, experimentar con diseño y mostrar cómo voy creciendo como aprendiz.</p>
+                <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+                <a class="project-link" href="#inicio">Estás aquí <span>↑</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+        <button class="carousel-btn carousel-btn--next" type="button" aria-label="Siguiente proyecto">›</button>
+
+        <div class="carousel-bottom">
+          <div class="carousel-dots" aria-label="Seleccionar proyecto">
+            <button class="dot is-active" type="button" aria-label="Ver Explora Culturas"></button>
+            <button class="dot" type="button" aria-label="Ver El fabricante de lágrimas"></button>
+            <button class="dot" type="button" aria-label="Ver este portafolio"></button>
+          </div>
+          <span class="carousel-hint">Desliza o usa las flechas</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section interests-section" id="intereses">
+      <div class="section-heading reveal">
+        <span class="number">04</span>
+        <div><p class="kicker">Más allá del código</p><h2>Mis intereses</h2></div>
+      </div>
+      <p class="section-intro reveal">No todo gira alrededor de una pantalla. También hay cosas que me ayudan a desconectarme, inspirarme y seguir siendo yo.</p>
+      <div class="interests-grid">
+        <!-- Fútbol -->
+        <article class="interest-card reveal">
+          <div class="card-image-container">
+            <img src="img/ft1.jfif" alt="Fútbol">
+          </div>
+          <div class="interest-card-content">
+            <h3>Fútbol</h3>
+            <p>Me gusta disfrutar los partidos, la emoción y esa sensación de estar apoyando a un equipo.</p>
+          </div>
+        </article>
+
+        <!-- Voleibol -->
+        <article class="interest-card reveal">
+          <div class="card-image-container">
+            <img src="img/ft2.jfif" alt="Voleibol"> <!-- Ajusta la extensión según sea .jpg, .png, etc. -->
+          </div>
+          <div class="interest-card-content">
+            <h3>Voleibol</h3>
+            <p>Me gusta porque combina movimiento, concentración y trabajo en equipo.</p>
+          </div>
+        </article>
+
+        <!-- Dibujar -->
+        <article class="interest-card reveal">
+          <div class="card-image-container">
+            <img src="img/ft3.jfif" alt="Dibujar">
+          </div>
+          <div class="interest-card-content">
+            <h3>Dibujar</h3>
+            <p>Es una de mis formas favoritas de dejar salir ideas y jugar con colores y detalles.</p>
+          </div>
+        </article>
+
+        <!-- Leer -->
+        <article class="interest-card reveal">
+          <div class="card-image-container">
+            <img src="img/ft4.jfif" alt="Leer">
+          </div>
+          <div class="interest-card-content">
+            <h3>Leer</h3>
+            <p>Me encanta perderme en historias, conocer personajes y descubrir mundos diferentes.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contacto">
+      <div class="contact-card reveal">
+        <div>
+          <span class="number">05</span>
+          <p class="kicker">¿Hablamos?</p>
+          <h2>Si quieres conocer más de mis proyectos, escríbeme.</h2>
+          <p>Estoy abierta a seguir aprendiendo, colaborar en proyectos y conocer nuevas ideas.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn--primary" href="mailto:preciadolaura202@gmail.com">Enviar correo</a>
+          <a class="github-link" href="https://github.com/preciadolaura202-cyber" target="_blank" rel="noopener">Ver GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Laura Quiroz</span>
+    <span>Hecho mientras sigo aprendiendo · 2026</span>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

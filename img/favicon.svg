@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="fav-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f5d4" />
+      <stop offset="50%" stop-color="#9d4edd" />
+      <stop offset="100%" stop-color="#ff007f" />
+    </linearGradient>
+  </defs>
+  <!-- Fondo circular oscuro acorde a tu web -->
+  <circle cx="16" cy="16" r="16" fill="#0b0f19" />
+  <!-- Mariposa minimalista del favicon -->
+  <path fill="url(#fav-grad)" d="M16,16 C14,12 9,9 5,11 C1,13 2,17 6,19 C9,20 13,18 16,16 Z"/>
+  <path fill="url(#fav-grad)" d="M16,16 C18,12 23,9 27,11 C31,13 30,17 26,19 C23,20 19,18 16,16 Z"/>
+  <path fill="#ffffff" d="M16,8 C15.5,12 15.5,20 16,24 C16.5,20 16.5,12 16,8 Z"/>
+</svg>

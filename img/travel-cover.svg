@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00d4ff"/><stop offset=".55" stop-color="#8a06ff"/><stop offset="1" stop-color="#ff3c9e"/></linearGradient></defs>
+<rect width="1200" height="700" fill="#0b0f19"/><circle cx="950" cy="140" r="90" fill="#00d4ff" opacity=".15"/><path d="M0 500 C240 420 420 560 650 470 S950 430 1200 500 V700 H0Z" fill="url(#g)" opacity=".45"/>
+<path d="M190 330 L520 260 L700 330 L520 400 L190 330Z" fill="none" stroke="#fff" stroke-width="9" opacity=".9"/><path d="M500 264 L580 180 L610 188 L570 280 M505 396 L580 480 L610 472 L565 382" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+<text x="90" y="130" fill="#fff" font-family="Arial,sans-serif" font-size="30" letter-spacing="5">PROYECTO WEB</text>
+<text x="90" y="190" fill="#fff" font-family="Arial,sans-serif" font-weight="700" font-size="68">Explora Culturas</text>
+<text x="90" y="240" fill="#b7c5d8" font-family="Arial,sans-serif" font-size="27">Agencia de viajes · HTML · CSS · JavaScript</text>
+</svg>
